@@ -121,8 +121,6 @@ SECRET_KEY=your_secret_key
 JWT_SECRET_KEY=your_jwt_secret_key
 ```
 
-Do not upload your actual `.env` file or credentials to GitHub.
-
 ### Step 4: Database Setup
 
 Create a PostgreSQL database named:
